@@ -1,0 +1,5 @@
+{
+  "name": "NeuroCheck",
+  "description": "Una aplicación para el seguimiento y análisis del estado del sistema nervioso con check-ins diarios, historial y patrones.",
+  "requestFramePermissions": []
+}
